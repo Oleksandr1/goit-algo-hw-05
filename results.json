@@ -1,0 +1,90 @@
+{
+  "cases": [
+    {
+      "article": "Стаття 1",
+      "pattern": "жадібний алгоритм",
+      "kind": "існуючий",
+      "results": {
+        "KMP": {
+          "time_ms": 111.189,
+          "found": 385
+        },
+        "Boyer-Moore": {
+          "time_ms": 20.488,
+          "found": 385
+        },
+        "Rabin-Karp": {
+          "time_ms": 78.545,
+          "found": 385
+        }
+      },
+      "best": "Boyer-Moore"
+    },
+    {
+      "article": "Стаття 1",
+      "pattern": "квантовий блокчейн",
+      "kind": "вигаданий",
+      "results": {
+        "KMP": {
+          "time_ms": 2567.746,
+          "found": -1
+        },
+        "Boyer-Moore": {
+          "time_ms": 292.0,
+          "found": -1
+        },
+        "Rabin-Karp": {
+          "time_ms": 2716.857,
+          "found": -1
+        }
+      },
+      "best": "Boyer-Moore"
+    },
+    {
+      "article": "Стаття 2",
+      "pattern": "структури даних",
+      "kind": "існуючий",
+      "results": {
+        "KMP": {
+          "time_ms": 10.671,
+          "found": 10
+        },
+        "Boyer-Moore": {
+          "time_ms": 4.481,
+          "found": 10
+        },
+        "Rabin-Karp": {
+          "time_ms": 8.183,
+          "found": 10
+        }
+      },
+      "best": "Boyer-Moore"
+    },
+    {
+      "article": "Стаття 2",
+      "pattern": "нейромережева капча",
+      "kind": "вигаданий",
+      "results": {
+        "KMP": {
+          "time_ms": 3801.565,
+          "found": -1
+        },
+        "Boyer-Moore": {
+          "time_ms": 384.568,
+          "found": -1
+        },
+        "Rabin-Karp": {
+          "time_ms": 3929.999,
+          "found": -1
+        }
+      },
+      "best": "Boyer-Moore"
+    }
+  ],
+  "totals_ms": {
+    "KMP": 6491.171,
+    "Boyer-Moore": 701.537,
+    "Rabin-Karp": 6733.584
+  },
+  "overall_best": "Boyer-Moore"
+}
